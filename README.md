@@ -60,5 +60,6 @@ Baseado no trabalho de [Esseh](https://github.com/Esseh/RPG-Maker-MV-Networking)
 
 ### Links Úteis:
 - [Documentação do NW.js](https://nwjs.io)
+- [Documentação do RPG MAKER MV](https://kinoar.github.io/rmmv-doc-web/index.html)
 - [Repositório Original](https://github.com/Esseh/RPG-Maker-MV-Networking)
 - [Baixar v0.48.4](https://dl.nwjs.io/v0.48.4/nwjs-sdk-v0.48.4-osx-x64.zip "Versão compatível com macOS")
