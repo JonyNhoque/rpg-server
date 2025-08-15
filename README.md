@@ -1,15 +1,5 @@
 # RPG Server - Plugin para Multiplayer no RPG Maker MV
 
-## Índice
-- [Requisitos](#-requisitos)
-- [Instalação](#-instalação)
-- [Configuração](#-configuração)
-- [Uso Básico](#-uso-básico)
-- [Exemplos Avançados](#-exemplos-avançados)
-- [FAQ](#-faq)
-- [Contribuição](#-contribuição)
-- [Licença](#-licença)
-
 ## Requisitos
 
 | Componente           | Versão     | Notas                          |
